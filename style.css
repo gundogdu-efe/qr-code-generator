@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Orbitron:wght@400..900&family=Varela+Round&display=swap');
+
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+main{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1000px;
+}
+
+body{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+    font-size: 1.6rem;
+    background: #f8f8f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #333;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    padding: 0 3rem;
+}
+
+.navbar h1{
+    font-size: 1.4rem;
+}
+
+.generator{
+  max-width: 400px;
+  text-align: center;
+}
+
+.generator p{
+    font-size: 1rem;
+    padding: 10px;
+}
+
+.generator h1{
+    font-size: 2rem;
+    margin-top: 50px;
+}
+
+/* FORMS */
+#generate-form {
+    display: flex;
+    flex-direction: column; 
+    gap: 10px; 
+    max-width: 400px; 
+    margin: 20px auto; 
+}
+
+#generate-form input,
+#generate-form select,
+#generate-form button {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#generate-form button {
+    background-color: #333;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#generate-form button:hover {
+    background-color: #555;
+}
+
+.img-section{
+    max-width: 400px;
+    height: auto;
+}
+
+/* GENERATED QR */
+#qrcode,
+#generated,
+#spinner {
+  margin-top: 20px;
+  text-align: center;
+  align-items: center;
+}
+
+#result-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Ortalamak için */
+  margin-top: 20px;
+}
+
+#qrcode {
+  margin-bottom: 15px; /* QR ile Save arasında boşluk */
+  align-items: center;
+  text-align: center;
+}
+
+/* FOOTER */
+footer{
+    height: 26vh;
+    margin: 0 1rem;
+}
+
+footer p{
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .img-section img {
+    max-width: 180px;
+    margin-bottom: 20px;
+  }
+}
